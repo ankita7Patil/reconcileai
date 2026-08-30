@@ -1,137 +1,254 @@
-# ReconcileAI — Autonomous Payment & Finance Reconciliation Controller
+# ReconcileAI
 
-ReconcileAI is a production-ready, autonomous finance reconciliation system designed to automate matching between payments, settlements, invoices, and bank records. Built for the Razorpay AI Builder Track 4 final submission, it features deterministic precise matching, automated exception classification, and dual-mode AI investigation (using Gemini/OpenAI or an offline deterministic fallback).
+## Autonomous Payment & Finance Reconciliation Controller
 
----
-
-## Key Features
-
-1. **Precision Reconciliation Engine**: Evaluates payment records against settlements, invoices, and bank feeds with strict matching rules and confidence thresholds.
-2. **Automated Exception Classification**: Identifies and flags anomalies like amount mismatches, fee differences, duplicate transactions, delayed settlements, partial settlements, and unknown transactions.
-3. **Dual-Mode AI Investigation**:
-   - **Mode 1 (LLM-Powered)**: Conducts advanced reasoning on exceptions if a Gemini or OpenAI API key is set.
-   - **Mode 2 (Offline Fallback)**: Automatically falls back to deterministic structured reasoning when no API keys are provided.
-4. **Interactive Manual Review Portal**: Allows finance controllers to inspect exceptions, view generated evidence/reasoning, and record decisions (Approve, Reject, or Unresolved).
-5. **Comprehensive Audit Logging**: Permanently logs system actions, manual review decisions, and report exports with real timestamps for compliance.
-6. **Detailed Evaluation Harness**: Measures performance against a 510-record ground-truth dataset with detailed metrics calculated dynamically.
+> An AI-powered financial reconciliation platform that automatically matches payments, settlements, invoices, and bank records, identifies exceptions, assists investigation, and keeps every decision auditable.
 
 ---
 
-## Technical Stack
+## 🚀 Overview
 
-- **Backend**: FastAPI, SQLAlchemy, SQLite, Pytest, Uvicorn, Pydantic Settings.
-- **Frontend**: React, Vite, Tailwind CSS, Lucide Icons, Recharts, TypeScript.
+**ReconcileAI** is an intelligent finance reconciliation system built for:
 
----
+**Razorpay AI Builder — Track 4: AI Finance Controller**
 
-## Project Structure
+Financial reconciliation is often a repetitive and time-consuming process. Finance teams need to compare records from multiple sources, identify mismatches, investigate exceptions, and manually record decisions.
 
-```
-reconcileai/
-├── backend/                  # FastAPI backend
-│   ├── app/
-│   │   ├── agents/           # Finance AI controller
-│   │   ├── api/              # API routes (core, upload, dashboard, review)
-│   │   ├── database/         # SQLite connection & initialization
-│   │   ├── llm/              # LLM provider switching & offline fallback
-│   │   ├── models/           # SQLAlchemy schemas (Payment, AuditLog, etc.)
-│   │   └── services/         # Reconciliation, ingestion, audit, evaluation
-├── data/
-│   ├── demo/                 # Generated synthetic financial datasets
-│   └── generate_dataset.py   # Synthesizer script for demo/evaluation data
-├── docs/                     # Documentation files
-│   ├── architecture.md       # Architectural overview
-│   └── evaluation.md         # Detailed evaluation metric calculations
-├── evaluation/
-│   └── evaluate.py           # Evaluation runner script
-├── src/                      # React / TypeScript frontend codebase
-├── tests/                    # Pytest test suite (100% passing)
-├── package.json              # Frontend packages
-└── requirements.txt          # Python dependencies
-```
+ReconcileAI brings this entire workflow into a single platform.
+
+It combines:
+
+- Deterministic transaction matching
+- Automated exception detection
+- Confidence-based reconciliation
+- AI-assisted investigation
+- Human-in-the-loop review
+- Audit logging
+- Performance evaluation
+
+The goal is simple:
+
+> **Automate routine reconciliation while keeping humans in control of important financial decisions.**
 
 ---
 
-## Getting Started
+# 🎯 Problem Statement
 
-### 1. Backend Setup & Dataset Generation
+Financial systems generate large amounts of transaction data from different sources.
 
-Clone the repository and install the Python dependencies:
+For example:
 
-```bash
-pip install -r requirements.txt
-```
+- Payment records
+- Settlement records
+- Invoice records
+- Bank records
 
-Create a `.env` file from the example:
+These records may not always match because of:
 
-```bash
-copy .env.example .env
-```
+- Amount differences
+- Processing fees
+- Duplicate transactions
+- Delayed settlements
+- Partial settlements
+- Missing transactions
+- Unknown transactions
 
-Generate the demo and evaluation datasets (creates 515 payments, 500 settlements, 500 invoices, 500 bank records, and ground truth):
+Manually identifying and investigating these differences is slow and error-prone.
 
-```bash
-python data/generate_dataset.py
-```
-
-Run the backend server:
-
-```bash
-uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --reload
-```
-
-The API will be available at `http://127.0.0.1:8000/`.
-
-### 2. Frontend Setup
-
-Install the packages and run the frontend development server:
-
-```bash
-npm install
-npm run dev
-```
-
-Open `http://localhost:5173/` in your browser.
+Finance teams need a system that can automatically identify what matches, what does not, and what requires human attention.
 
 ---
 
-## Running the Evaluation Script
+# 💡 Our Solution
 
-To run the evaluation runner and generate the performance report against ground truth, execute:
+ReconcileAI provides an end-to-end reconciliation workflow.
 
-```bash
-python evaluation/evaluate.py
-```
+Instead of manually checking every transaction, the system:
 
-### Expected Output Metrics
-- **Total eligible records**: 465
-- **Correctly reconciled records**: 455
-- **Ground-Truth Match Rate**: 97.85%
-- **Exception Precision**: ~86.49%
-- **Exception Recall**: ~98.46%
-- **F1 Score**: ~92.09%
-- **False Positive Rate**: ~5.26%
-- **Auto-Reconciliation Rate**: 72.84%
-- **Manual Review Rate**: 27.16%
+1. Ingests financial data
+2. Validates and processes records
+3. Matches related transactions
+4. Calculates confidence
+5. Identifies unmatched or suspicious records
+6. Classifies exceptions
+7. Investigates exceptions using AI
+8. Allows a finance controller to review the result
+9. Records the final decision
+10. Maintains an audit trail
 
----
-
-## Running the Tests
-
-A comprehensive 13-test test suite is provided to validate health, matching, exception handling, manual reviews, audit trails, and evaluation calculations:
-
-```bash
-python -m pytest
-```
+This allows finance teams to focus their time on **exceptions and decisions rather than repetitive data comparison.**
 
 ---
 
-## Production Deployment Environment Variables
+# 🎯 Project Objectives
 
-Configure these variables in your hosting environment to prepare ReconcileAI for production:
+The main objectives of ReconcileAI are:
 
-* **`APP_ENV`**: Set to `production` (disables raw exception stack traces).
-* **`DATABASE_URL`**: SQL Database URI (e.g. `sqlite:///./reconcileai.db` or your production PostgreSQL database URL).
-* **`FRONTEND_ORIGIN`**: The URL of your hosted React frontend (e.g. `https://reconcileai.example.com`). This ensures secure CORS headers without wildcard rules. Defaults to `http://localhost:5173` for development.
-* **`VITE_API_BASE`**: The URL of your hosted FastAPI backend (e.g. `https://api.reconcileai.example.com`) used by the React client. Defaults to `http://127.0.0.1:8000` for development.
+- Automate financial reconciliation
+- Reduce repetitive manual finance operations
+- Match transactions across multiple financial data sources
+- Detect discrepancies automatically
+- Classify financial exceptions
+- Prioritize transactions that require human attention
+- Provide AI-assisted investigation
+- Maintain transparent and auditable decisions
+- Measure reconciliation performance against ground truth
 
+---
+
+# ✨ Key Features
+
+## 1. Precision Reconciliation Engine
+
+The reconciliation engine evaluates financial records across:
+
+- Payments
+- Settlements
+- Invoices
+- Bank records
+
+It uses deterministic matching rules and confidence thresholds to determine whether records can be reconciled.
+
+The engine distinguishes between:
+
+- Successfully reconciled records
+- Records requiring review
+- Unresolved transactions
+
+---
+
+## 2. Automated Exception Classification
+
+When transactions cannot be normally reconciled, ReconcileAI identifies the type of exception.
+
+Supported exception categories include:
+
+- Amount mismatch
+- Fee difference
+- Duplicate transaction
+- Delayed settlement
+- Partial settlement
+- Unknown transaction
+
+This makes exception handling easier for finance controllers.
+
+---
+
+## 3. 🤖 Dual-Mode AI Investigation
+
+ReconcileAI supports two AI investigation modes.
+
+### Mode 1 — LLM-Powered Investigation
+
+When a Gemini or OpenAI API key is available, the system can use an LLM to investigate financial exceptions and generate structured reasoning.
+
+### Mode 2 — Deterministic Offline Fallback
+
+If an external AI provider is unavailable or no API key is configured, the system automatically uses a deterministic fallback.
+
+This means the core reconciliation workflow does not completely depend on an external AI service.
+
+---
+
+## 4. 👨‍💼 Human-in-the-Loop Review
+
+AI assists the finance controller, but the final decision remains with the human reviewer.
+
+Controllers can inspect:
+
+- Transaction information
+- Matching evidence
+- Exception category
+- Confidence information
+- AI-generated reasoning
+
+They can then make a decision:
+
+**Approve**
+
+**Reject**
+
+**Unresolved**
+
+This approach provides human oversight for important financial decisions.
+
+---
+
+## 5. 📋 Comprehensive Audit Trail
+
+ReconcileAI records important actions performed inside the system.
+
+The audit trail can include:
+
+- Reconciliation actions
+- Manual review decisions
+- System actions
+- Report exports
+- Timestamps
+
+This provides transparency and makes financial decisions easier to trace.
+
+---
+
+## 6. 📊 Evaluation Harness
+
+The project includes a dedicated evaluation pipeline.
+
+The evaluation system compares reconciliation results against a ground-truth dataset and dynamically calculates performance metrics.
+
+The project uses a **510-record ground-truth dataset** for evaluation.
+
+---
+
+# 🔄 End-to-End Workflow
+
+```text
+                    Financial Data
+                          │
+          ┌───────────────┼────────────────┐
+          │               │                │
+          ▼               ▼                ▼
+      Payments       Settlements        Invoices
+          │               │                │
+          └───────────────┼────────────────┘
+                          │
+                          ▼
+                    Bank Records
+                          │
+                          ▼
+                 ┌─────────────────┐
+                 │ Data Ingestion  │
+                 │ & Validation    │
+                 └────────┬────────┘
+                          │
+                          ▼
+                 ┌─────────────────┐
+                 │ Reconciliation  │
+                 │ Engine          │
+                 └────────┬────────┘
+                          │
+                ┌─────────┴─────────┐
+                │                   │
+                ▼                   ▼
+         Reconciled Records     Exceptions
+                                    │
+                                    ▼
+                           ┌─────────────────┐
+                           │ AI Investigation│
+                           └────────┬────────┘
+                                    │
+                                    ▼
+                           ┌─────────────────┐
+                           │ Human Review    │
+                           └────────┬────────┘
+                                    │
+                     ┌──────────────┼──────────────┐
+                     ▼              ▼              ▼
+                  Approve         Reject       Unresolved
+                     │              │              │
+                     └──────────────┼──────────────┘
+                                    ▼
+                           ┌─────────────────┐
+                           │   Audit Trail   │
+                           │   & Reporting   │
+                           └─────────────────┘
