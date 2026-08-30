@@ -260,6 +260,9 @@ def import_csv(db: Session, kind: str, content: bytes, replace: bool = True) -> 
 
     model = MODEL_BY_KIND[kind]
     if replace:
+        from backend.app.models import AIInvestigation, ReviewDecision, ExceptionRecord, ReconciliationResult
+        for ref_model in [AIInvestigation, ReviewDecision, ExceptionRecord, ReconciliationResult]:
+            db.execute(delete(ref_model))
         db.execute(delete(model))
 
     defaults = OPTIONAL_DEFAULTS.get(kind, {})
