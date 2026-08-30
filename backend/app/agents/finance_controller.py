@@ -34,10 +34,11 @@ class FinanceControllerAgent:
             "confidence": exception.confidence,
         }
         result = self.provider.investigate(payload)
+        result["human_review_required"] = int(result["human_review_required"])
         investigation = AIInvestigation(exception_id=exception_id, **result)
         db.add(investigation)
         exception.recommended_action = result["recommended_action"]
-        exception.human_review_required = int(result["human_review_required"])
+        exception.human_review_required = result["human_review_required"]
         log_event(
             db,
             "ai_recommendation_generated",
