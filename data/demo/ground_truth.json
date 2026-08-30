@@ -1,0 +1,3066 @@
+{
+  "generated_at": "2026-08-30",
+  "description": "Controlled synthetic finance reconciliation dataset for ReconcileAI.",
+  "records": {
+    "TXN1001": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1002": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1003": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1004": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1005": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1006": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1007": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1008": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1009": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1010": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1011": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1012": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1013": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1014": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1015": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1016": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1017": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1018": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1019": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1020": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1021": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1022": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1023": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1024": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1025": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1026": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1027": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1028": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1029": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1030": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1031": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1032": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1033": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1034": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1035": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1036": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1037": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1038": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1039": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1040": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1041": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1042": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1043": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1044": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1045": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1046": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1047": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1048": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1049": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1050": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1051": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1052": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1053": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1054": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1055": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1056": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1057": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1058": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1059": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1060": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1061": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1062": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1063": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1064": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1065": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1066": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1067": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1068": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1069": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1070": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1071": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1072": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1073": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1074": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1075": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1076": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1077": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1078": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1079": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1080": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1081": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1082": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1083": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1084": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1085": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1086": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1087": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1088": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1089": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1090": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1091": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1092": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1093": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1094": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1095": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1096": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1097": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1098": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1099": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1100": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1101": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1102": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1103": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1104": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1105": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1106": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1107": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1108": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1109": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1110": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1111": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1112": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1113": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1114": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1115": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1116": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1117": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1118": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1119": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1120": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1121": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1122": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1123": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1124": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1125": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1126": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1127": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1128": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1129": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1130": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1131": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1132": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1133": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1134": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1135": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1136": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1137": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1138": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1139": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1140": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1141": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1142": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1143": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1144": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1145": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1146": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1147": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1148": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1149": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1150": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1151": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1152": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1153": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1154": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1155": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1156": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1157": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1158": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1159": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1160": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1161": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1162": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1163": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1164": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1165": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1166": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1167": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1168": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1169": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1170": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1171": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1172": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1173": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1174": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1175": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1176": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1177": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1178": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1179": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1180": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1181": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1182": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1183": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1184": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1185": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1186": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1187": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1188": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1189": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1190": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1191": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1192": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1193": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1194": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1195": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1196": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1197": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1198": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1199": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1200": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1201": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1202": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1203": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1204": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1205": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1206": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1207": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1208": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1209": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1210": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1211": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1212": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1213": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1214": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1215": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1216": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1217": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1218": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1219": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1220": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1221": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1222": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1223": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1224": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1225": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1226": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1227": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1228": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1229": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1230": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1231": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1232": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1233": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1234": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1235": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1236": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1237": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1238": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1239": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1240": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1241": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1242": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1243": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1244": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1245": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1246": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1247": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1248": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1249": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1250": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1251": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1252": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1253": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1254": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1255": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1256": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1257": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1258": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1259": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1260": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1261": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1262": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1263": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1264": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1265": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1266": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1267": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1268": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1269": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1270": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1271": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1272": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1273": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1274": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1275": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1276": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1277": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1278": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1279": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1280": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1281": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1282": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1283": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1284": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1285": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1286": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1287": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1288": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1289": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1290": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1291": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1292": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1293": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1294": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1295": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1296": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1297": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1298": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1299": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1300": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1301": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1302": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1303": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1304": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1305": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1306": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1307": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1308": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1309": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1310": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1311": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1312": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1313": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1314": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1315": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1316": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1317": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1318": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1319": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1320": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1321": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1322": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1323": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1324": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1325": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1326": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1327": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1328": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1329": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1330": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1331": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1332": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1333": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1334": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1335": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1336": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1337": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1338": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1339": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1340": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1341": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1342": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1343": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1344": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1345": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1346": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1347": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1348": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1349": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1350": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1351": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1352": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1353": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1354": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1355": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1356": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1357": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1358": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1359": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1360": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1361": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1362": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1363": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1364": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1365": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1366": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1367": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1368": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1369": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1370": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1371": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1372": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1373": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1374": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1375": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1376": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1377": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1378": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1379": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1380": {
+      "expected_status": "matched",
+      "exception_type": "none",
+      "eligible": true,
+      "category": "clean"
+    },
+    "TXN1381": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1382": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1383": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1384": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1385": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1386": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1387": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1388": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1389": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1390": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1391": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1392": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1393": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1394": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1395": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1396": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1397": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1398": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1399": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1400": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1401": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1402": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1403": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1404": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1405": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1406": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1407": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1408": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1409": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1410": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1411": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1412": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1413": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1414": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1415": {
+      "expected_status": "amount_mismatch",
+      "exception_type": "amount_mismatch",
+      "eligible": true,
+      "category": "amount_mismatch"
+    },
+    "TXN1416": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1417": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1418": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1419": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1420": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1421": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1422": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1423": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1424": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1425": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1426": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1427": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1428": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1429": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1430": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1431": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1432": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1433": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1434": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1435": {
+      "expected_status": "missing_settlement",
+      "exception_type": "missing_settlement",
+      "eligible": false,
+      "category": "missing_settlement"
+    },
+    "TXN1436": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1437": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1438": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1439": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1440": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1441": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1442": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1443": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1444": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1445": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1446": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1447": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1448": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1449": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1450": {
+      "expected_status": "duplicate_transaction",
+      "exception_type": "duplicate_transaction",
+      "eligible": false,
+      "category": "duplicate_transaction"
+    },
+    "TXN1451": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1452": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1453": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1454": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1455": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1456": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1457": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1458": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1459": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1460": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1461": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1462": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1463": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1464": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1465": {
+      "expected_status": "delayed_settlement",
+      "exception_type": "delayed_settlement",
+      "eligible": true,
+      "category": "delayed_settlement"
+    },
+    "TXN1466": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1467": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1468": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1469": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1470": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1471": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1472": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1473": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1474": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1475": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1476": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1477": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1478": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1479": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1480": {
+      "expected_status": "fee_difference",
+      "exception_type": "fee_difference",
+      "eligible": true,
+      "category": "fee_difference"
+    },
+    "TXN1481": {
+      "expected_status": "multiple_possible_matches",
+      "exception_type": "multiple_possible_matches",
+      "eligible": true,
+      "category": "multiple_possible_matches"
+    },
+    "TXN1482": {
+      "expected_status": "multiple_possible_matches",
+      "exception_type": "multiple_possible_matches",
+      "eligible": true,
+      "category": "multiple_possible_matches"
+    },
+    "TXN1483": {
+      "expected_status": "multiple_possible_matches",
+      "exception_type": "multiple_possible_matches",
+      "eligible": true,
+      "category": "multiple_possible_matches"
+    },
+    "TXN1484": {
+      "expected_status": "multiple_possible_matches",
+      "exception_type": "multiple_possible_matches",
+      "eligible": true,
+      "category": "multiple_possible_matches"
+    },
+    "TXN1485": {
+      "expected_status": "multiple_possible_matches",
+      "exception_type": "multiple_possible_matches",
+      "eligible": true,
+      "category": "multiple_possible_matches"
+    },
+    "TXN1486": {
+      "expected_status": "multiple_possible_matches",
+      "exception_type": "multiple_possible_matches",
+      "eligible": true,
+      "category": "multiple_possible_matches"
+    },
+    "TXN1487": {
+      "expected_status": "multiple_possible_matches",
+      "exception_type": "multiple_possible_matches",
+      "eligible": true,
+      "category": "multiple_possible_matches"
+    },
+    "TXN1488": {
+      "expected_status": "multiple_possible_matches",
+      "exception_type": "multiple_possible_matches",
+      "eligible": true,
+      "category": "multiple_possible_matches"
+    },
+    "TXN1489": {
+      "expected_status": "multiple_possible_matches",
+      "exception_type": "multiple_possible_matches",
+      "eligible": true,
+      "category": "multiple_possible_matches"
+    },
+    "TXN1490": {
+      "expected_status": "multiple_possible_matches",
+      "exception_type": "multiple_possible_matches",
+      "eligible": true,
+      "category": "multiple_possible_matches"
+    },
+    "TXN1491": {
+      "expected_status": "partial_settlement",
+      "exception_type": "partial_settlement",
+      "eligible": true,
+      "category": "partial_settlement"
+    },
+    "TXN1492": {
+      "expected_status": "partial_settlement",
+      "exception_type": "partial_settlement",
+      "eligible": true,
+      "category": "partial_settlement"
+    },
+    "TXN1493": {
+      "expected_status": "partial_settlement",
+      "exception_type": "partial_settlement",
+      "eligible": true,
+      "category": "partial_settlement"
+    },
+    "TXN1494": {
+      "expected_status": "partial_settlement",
+      "exception_type": "partial_settlement",
+      "eligible": true,
+      "category": "partial_settlement"
+    },
+    "TXN1495": {
+      "expected_status": "partial_settlement",
+      "exception_type": "partial_settlement",
+      "eligible": true,
+      "category": "partial_settlement"
+    },
+    "TXN1496": {
+      "expected_status": "partial_settlement",
+      "exception_type": "partial_settlement",
+      "eligible": true,
+      "category": "partial_settlement"
+    },
+    "TXN1497": {
+      "expected_status": "partial_settlement",
+      "exception_type": "partial_settlement",
+      "eligible": true,
+      "category": "partial_settlement"
+    },
+    "TXN1498": {
+      "expected_status": "partial_settlement",
+      "exception_type": "partial_settlement",
+      "eligible": true,
+      "category": "partial_settlement"
+    },
+    "TXN1499": {
+      "expected_status": "partial_settlement",
+      "exception_type": "partial_settlement",
+      "eligible": true,
+      "category": "partial_settlement"
+    },
+    "TXN1500": {
+      "expected_status": "partial_settlement",
+      "exception_type": "partial_settlement",
+      "eligible": true,
+      "category": "partial_settlement"
+    },
+    "UNKNOWN001": {
+      "expected_status": "unknown_transaction",
+      "exception_type": "unknown_transaction",
+      "eligible": false,
+      "category": "unknown_transaction"
+    },
+    "UNKNOWN002": {
+      "expected_status": "unknown_transaction",
+      "exception_type": "unknown_transaction",
+      "eligible": false,
+      "category": "unknown_transaction"
+    },
+    "UNKNOWN003": {
+      "expected_status": "unknown_transaction",
+      "exception_type": "unknown_transaction",
+      "eligible": false,
+      "category": "unknown_transaction"
+    },
+    "UNKNOWN004": {
+      "expected_status": "unknown_transaction",
+      "exception_type": "unknown_transaction",
+      "eligible": false,
+      "category": "unknown_transaction"
+    },
+    "UNKNOWN005": {
+      "expected_status": "unknown_transaction",
+      "exception_type": "unknown_transaction",
+      "eligible": false,
+      "category": "unknown_transaction"
+    },
+    "UNKNOWN006": {
+      "expected_status": "unknown_transaction",
+      "exception_type": "unknown_transaction",
+      "eligible": false,
+      "category": "unknown_transaction"
+    },
+    "UNKNOWN007": {
+      "expected_status": "unknown_transaction",
+      "exception_type": "unknown_transaction",
+      "eligible": false,
+      "category": "unknown_transaction"
+    },
+    "UNKNOWN008": {
+      "expected_status": "unknown_transaction",
+      "exception_type": "unknown_transaction",
+      "eligible": false,
+      "category": "unknown_transaction"
+    },
+    "UNKNOWN009": {
+      "expected_status": "unknown_transaction",
+      "exception_type": "unknown_transaction",
+      "eligible": false,
+      "category": "unknown_transaction"
+    },
+    "UNKNOWN010": {
+      "expected_status": "unknown_transaction",
+      "exception_type": "unknown_transaction",
+      "eligible": false,
+      "category": "unknown_transaction"
+    }
+  }
+}
