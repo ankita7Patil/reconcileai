@@ -35,11 +35,10 @@ def create_app() -> FastAPI:
     import traceback
     @app.exception_handler(Exception)
     async def unexpected_error(_: Request, exc: Exception):
-        tb = traceback.format_exc()
-        print(tb)
+        print(traceback.format_exc())
         return JSONResponse(
             status_code=500,
-            content={"detail": str(exc), "traceback": tb}
+            content={"detail": "Unexpected server error. No financial decision was committed."}
         )
 
     return app
